@@ -1,0 +1,8 @@
+{
+  "name": "taptap-demo-h5-public-dist-branch",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo prebuilt-in-dist"
+  }
+}
